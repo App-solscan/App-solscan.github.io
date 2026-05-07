@@ -1,0 +1,147 @@
+{
+  "settings": {
+    "name": "App-solscan",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/solscan-favicon.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://App-solscan.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://App-solscan.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "n8hgoawglo",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Solscan - Explorer",
+        "meta_descr": "Explore Solscan, the leading blockchain explorer for the Solana network. Learn how to track transactions, analyze wallets, monitor NFTs, and explore DeFi activity on Solana.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://solscan.io/\"><img src=\"@PROJECT_PATH@/assets/images/solscan.png\" alt=\"solscan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "viVKIA3A1J",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>- Explorer</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan</a>: The Complete Guide to Solana’s Blockchain Explorer</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">In the rapidly growing world of blockchain technology, transparency is essential. Every transaction, token transfer, NFT mint, and smart contract interaction on a blockchain is recorded permanently. However, raw blockchain data is difficult for most users to understand. That is where blockchain explorers come in.<br><br>For the Solana ecosystem, one of the most widely used explorers is Solscan.<br><br><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>is a blockchain explorer and analytics platform built specifically for the Solana network. It allows users to search and analyze wallet addresses, transactions, tokens, NFTs, decentralized finance (DeFi) activity, and network statistics in real time. Whether you are a crypto trader, NFT collector, developer, or blockchain researcher, Solscan provides an easy way to interact with Solana’s on-chain data.<br><br><b>What Is <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>?<br></b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>is a public blockchain explorer for the Solana blockchain. It functions similarly to how Google indexes websites, except Solscan indexes blockchain data. Users can search for transaction hashes, wallet addresses, token contracts, NFTs, and programs to view detailed information about activity on the Solana network.<br> <br>The platform is designed to make blockchain information readable and accessible. Instead of viewing complex technical data, users can analyze transactions through a user-friendly interface.<br>According to <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>documentation, the platform is independent and is not operated by the Solana Foundation. <br><br><b>Key Features of <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan</a><br>1. Transaction Tracking :-</b><br>One of Solscan’s most important functions is transaction tracking. Users can paste a transaction signature into the search bar and instantly view:<br><b>. </b>Transaction status<br><b>. </b>Timestamp<br><b>. </b>Sender and receiver wallets<br><b>. </b>Transfer amount<br><b>. </b>Network fees<br><b>. </b>Token movement<br><b>. </b>Smart contract interactions<br>This feature is especially useful for verifying whether a transaction has been completed successfully.<br><br><b>2. Wallet Analysis :-<br></b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>allows users to inspect Solana wallet addresses in detail. By entering a wallet address, users can see:<br><b>.</b> SOL balance<br><b>. </b>Token holdings<br><b>. </b>NFT collections<br><b>. </b>Transaction history<br><b>. </b>DeFi activity<br><b>. </b>Staking information<br>Crypto traders often use this feature to monitor whale wallets and analyze trading behavior.<br><br><b>3. Token Information :-<br></b>Every SPL token on Solana can be explored through <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan</a>. Token pages usually display:<br><b>. </b>Token supply<br><b>. </b>Number of holders<br><b>. </b>Price data<br><b>. </b>Transaction volume<br><b>. </b>Mint address<br><b>. </b>Token transfers<br>This helps users verify whether a token is legitimate before trading or investing.<br><br><b>4. NFT Exploration :-<br></b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>also supports NFTs on Solana. Users can explore:<br><b>. </b>NFT ownership<br><b>. </b>Metadata<br><b>. </b>Mint history<br><b>. </b>Collection statistics<br><b>. </b>Floor prices<br>NFT traders use <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>to confirm authenticity and monitor NFT activity across marketplaces.<br><br><b>5. DeFi and Analytics Dashboard :-<br></b>The platform includes dashboards for decentralized finance protocols operating on Solana. These dashboards provide insights into:<br><b>. </b>Trading volume<br><b>. </b>Total value locked (TVL)<br><b>. </b>Active users<br><b>. </b>Liquidity flows<br>This makes <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>useful for investors and analysts researching Solana-based DeFi projects. <br><br><b>How <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>Works<br></b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>continuously indexes data from the Solana blockchain using its infrastructure and APIs. The platform organizes blockchain records into searchable categories such as accounts, transactions, tokens, and programs.<br><br>When a user searches for information, <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>retrieves indexed blockchain data and presents it in a readable format.<br><br>Unlike crypto wallets, <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>does not hold funds or private keys. It is purely an information and analytics tool. <br><br><b>Why <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>Is Important<br>Transparency</b><br>Blockchain technology is built on transparency. Solscan allows anyone to independently verify transactions and wallet activity.<br><br><b>Security Verification<br></b>Users can confirm whether tokens are authentic or identify suspicious transactions before interacting with unknown projects.<br><br><b>Learning Tool<br></b>Beginners can use Solscan to understand how blockchain transactions work in practice.<br><br><b>Research and Development<br></b>Developers and analysts rely on Solscan APIs and analytics tools for building applications and studying network activity.<br><br><b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>vs Other Blockchain Explorers<br></b><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>is often compared to other explorers such as:<br><b>. </b>Solana Explorer<br><b>. </b>Etherscan<br><b>. </b>Blockchain.com<br>While Solana Explorer is the official explorer for the Solana network, many users prefer Solscan because of its cleaner interface, analytics tools, and advanced tracking features.<br> <br>In 2024, Solscan was acquired by Etherscan, one of the most recognized Ethereum blockchain explorers. <br><br><b>Is <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>Safe?<br></b>Solscan is generally considered safe because it is a read-only blockchain explorer. Users do not need to connect wallets or provide private keys simply to browse blockchain data.<br>However, users should still exercise caution when clicking external links associated with unknown tokens or NFTs, as scams exist throughout the crypto ecosystem.<br><br><b>Limitations of <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan</a><br></b>Despite its strengths, Solscan has some limitations:<br><b>. </b>Some token metadata may appear incomplete<br><b>. </b>New projects may not be indexed immediately<br><b>. </b>NFT analytics are less advanced than specialized NFT tools<br><b>. </b>Blockchain data can sometimes be difficult for beginners to interpret<br><b>. </b>Like any explorer, Solscan depends on accurate indexing and network synchronization.<br><br><b>The Future of <a href=\"https://solscan.io/\" class=\"text-primary\">Solscan</a><br></b>As the Solana ecosystem continues to expand, Solscan is expected to play a larger role in blockchain analytics and transparency. The platform already offers APIs, analytics services, and enterprise solutions for developers and businesses.<br> <br>With growing adoption of DeFi, NFTs, and Web3 applications on Solana, blockchain explorers like Solscan will remain essential infrastructure for users navigating decentralized systems.<br><br><b>Conclusion</b><br><a href=\"https://solscan.io/\" class=\"text-primary\">Solscan </a>has become one of the most important tools in the Solana ecosystem. By transforming complex blockchain records into understandable information, it helps users verify transactions, analyze wallets, research tokens, and explore NFTs with ease.<br><br>For beginners, Solscan provides a gateway into understanding how the Solana blockchain operates. For advanced users, it offers powerful analytics and transparency tools that support trading, development, and research.<br><br>As blockchain adoption grows worldwide, platforms like Solscan will continue to bridge the gap between raw decentralized data and practical usability.<br></p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "viVKJB1M06",
+          "_anchor": "article07-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
